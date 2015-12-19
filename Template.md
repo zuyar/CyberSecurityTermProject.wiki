@@ -12,11 +12,11 @@
 
 .....
 
-### II. EASE OF USE
+### II. RELATED WORKS
 
 ......
 
-### III. PREPARE YOUR PAPER BEFORE STYLING
+### III. CURRENT SITUATION
 
 ....
 
